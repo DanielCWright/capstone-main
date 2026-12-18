@@ -73,7 +73,7 @@ li {
   text-shadow: none;
 }
 /* i don't know what to exactly do here, because i only applied a single background image and the page for the person was pretty me..... so.... i added another image, so i un-commented out the image styling. ./shrug */
-img {
+.breatheWrap > img {
   max-height: 25vh;
   max-width: 30vw;
   border-radius: 50%;
@@ -87,19 +87,19 @@ figcaption {
   font-size: 2vh;
   bottom: 2vh;
 }
-.good, .not-good, .weeee {
+.good, .not-good, .summary {
   border-style: outset;
   border-color: #1c1c73; 
   margin: 5px;
   padding: 10px;
 }
-.good:hover, .not-good:hover, .weeee:hover {
+.good:hover, .not-good:hover, .summary:hover {
   transform: scale(1.15);
   max-width: 100vw;
 }
 .good:hover p, .good:hover li,
 .not-good:hover p, .not-good:hover li,
-.weeee:hover p, .weeee:hover li {
+.summary:hover p, .summary:hover li {
   transform: scale(.87);
   font-size: 1.5em;
   text-shadow: 1px 1px 3px rgba(0, 0, 0, 1),
@@ -107,7 +107,7 @@ figcaption {
     1px -1px 3px rgba(0, 0, 0, 1),
     -1px -1px 3px rgba(0, 0, 0, 1);
 }
-.good:hover h2, .not-good:hover h2, .weeee:hover h2 {
+.good:hover h2, .not-good:hover h2, .summary:hover h2 {
   font-size: 2em;
 }
 .good { 
@@ -122,11 +122,11 @@ figcaption {
 .not-good:hover { 
   background-color: rgba(127, 127, 127, 1); 
 }
-.weeee {
+.summary {
   background-color: rgba(0, 0, 12, .2);
   margin-bottom: 40px;
 }
-.weeee:hover {
+.summary:hover {
   background-color: rgba(0, 0, 12, 1);
   margin-bottom: 50px;
 }
@@ -185,6 +185,20 @@ figcaption {
 }
 .bestBox:active .breatheWrap > img {
   animation: none;
+}
+#axolotls-list {
+  list-style-type: none;
+  padding: 0;
+}
+#axolotls-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(25vw, 100%), 1fr));
+  gap: 2vw;
+  margin-top: 2vh;
+}
+#axolotls-images img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
 }
 @keyframes funzo {
   0% {
