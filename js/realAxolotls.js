@@ -70,3 +70,4 @@ function searchSubmit(event) {
 searchForm.addEventListener("submit", searchSubmit);
 
 renderAxolotls(axolotls);
+
