@@ -4,13 +4,32 @@
     <meta charset="UTF-8">
     <title>Learning Is Fun</title>
     <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/realAxolotls.js" defer></script>
   </head>
   <body> 
     <nav>
       <a href="../index.html">Home</a>
-      <a href="..html/realAxolotls.html">Real Axolotls</a>
-      <a href="aIAxolotls.html">A.I. Axolots</a>
+      <a href="realAxolotls.html">Real Axolotls</a>
+      <a href="aIAxolotls.html">A.I. Axolotls</a>
       <a href="axolotlFun.html">Axolotl Fun</a>
     </nav>
+    <header>      
+      <h1>Real Axolotls</h1>
+      <p>Lots of people photograph axolotls at home or in the wild.</p>
+    </header>
+    <main>
+      <section class="card" aria-labelledby="finder-title">
+        <h2 id="finder-title">Search images by keyword.</h2>
+        <form id="search-form">
+          <label for="search-input">Image contains.</label>
+          <input id="search-input" type="search" autocomplete="off" aria-describedby="search-help">
+          <button type="submit">Search</button>
+        </form>
+        <p id="search-help">Leave the search empty to show every Real Axolotl.</p>
+        <p id="result-status" aria-live="polite"></p>
+        <ul id="axolotls-list"></ul>
+        <div id="axolotls-images"></div>
+      </section>
+    </main>
   </body>
 </html>
